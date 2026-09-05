@@ -32,20 +32,18 @@ Autotune requires Python 3.11 or 3.12 and an LLVM toolchain with `clang` and `op
 
 ```bash
 pip install autotune-doctor
-
 ```
 
-Or install from source: 
+Or install from source:
 
-``` bash
+```bash
 git clone https://github.com/youknowme19/Autotune-The-Phase-Ordering-CLI-Doctor.git
 cd Autotune-The-Phase-Ordering-CLI-Doctor
 pip install -e ".[dev]"
-
 ```
 
-## Verify the local toolchain: 
+Verify the local toolchain:
 
-``` bash 
+```bash
 autotune doctor
 ```
